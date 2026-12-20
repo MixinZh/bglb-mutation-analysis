@@ -135,4 +135,10 @@ Corrections and improvements are welcome through GitHub issues or pull requests.
 
 ## License
 
-The code and documentation are copyright 2026 Mixin Zhao and are released under the [MIT License](LICENSE). That license does not relicense D2D data or CatPred, which remain subject to their own terms.
+The code and documentation are copyright 2026 Mixin Zhao and are released under the [MIT-based terms with an Anthropic exclusion](LICENSE). That license does not relicense D2D data or CatPred, which remain subject to their own terms.
+
+## Anthropic exclusion
+
+The [license notice](LICENSE) reserves rights against Anthropic and its
+affiliates, including for scraping, model training and evaluation.
+Third-party materials retain their own terms.
